@@ -12,6 +12,23 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body id="top">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <filter id="clear-grey" color-interpolation-filters="sRGB">
+          <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  1 0 0 0 0"/>
+          <feComponentTransfer>
+            <feFuncA type="table" tableValues="1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1"/>
+          </feComponentTransfer>
+          <feComposite in="SourceGraphic" operator="in"/>
+        </filter>
+      </defs>
+    </svg>
+    <style>
+      .brand img, .signature img {
+        clip-path: inset(5% 0 0);
+        filter: url(#clear-grey);
+      }
+    </style>
     <div class="strip">Pan-India delivery from Jaipur</div>
     <header>
       <button id="menu" aria-label="Menu" aria-expanded="false">☰</button
