@@ -1,7 +1,148 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Scale Society — curated die-cast models for collectors"><title>Scale Society | Curated for the Collectors</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
-<div class="announcement">BUILT FOR COLLECTORS <b>✦</b> CURATED DIE-CAST CULTURE</div><header><a class="brand" href="#top"><i>SS</i><span>SCALE <b>SOCIETY</b><small>CURATED FOR THE COLLECTORS</small></span></a><nav><a href="#collection">Collection</a><a href="#about">Our Story</a></nav><button id="cartToggle" class="bag">BAG <em id="cartCount">0</em></button></header>
-<main id="top"><section class="hero"><div><p class="eyebrow">THE COLLECTOR'S PIT LANE</p><h1>SMALL SCALE.<br><strong>BIG PASSION.</strong></h1><p class="intro">Rare finds. Iconic machines. A collection built for those who live and breathe die-cast.</p><a class="cta" href="#collection">EXPLORE THE COLLECTION ↗</a></div><div class="hero-art"><span class="scale">01<br>/64</span><div class="rings"></div><p>COLLECT<br>WHAT MOVES YOU.</p></div></section><div class="ticker">PRECISION <b>✦</b> PASSION <b>✦</b> PERFORMANCE <b>✦</b> COLLECTIBLES</div>
-<section id="collection" class="collection"><div class="section-head"><div><p class="eyebrow">HANDPICKED FOR YOUR SHELF</p><h2>THE COLLECTION<span>.</span></h2></div><p>A little something for every kind of collector.</p></div><div class="filters" id="filters"><button class="active" data-category="All">ALL MODELS</button><button data-category="Hot Wheels">HOT WHEELS</button><button data-category="Premium">PREMIUM</button><button data-category="JDM">JDM</button></div><div class="products" id="productGrid"></div></section>
-<section class="manifesto" id="about"><p class="eyebrow">MORE THAN MINIATURES</p><h2>EVERY MODEL HAS<br><strong>A STORY.</strong></h2><p>Scale Society is a space for collectors who appreciate the details, the design, and the machines behind every model.</p></section></main>
-<footer><a class="brand" href="#top"><i>SS</i><span>SCALE <b>SOCIETY</b><small>CURATED FOR THE COLLECTORS</small></span></a><p>© <span id="year"></span> Scale Society. Made for collectors.</p></footer>
-<div class="shade" id="shade"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h2>YOUR BAG</h2><button id="cartClose">✕</button></div><div id="cartItems" class="cart-items"><p class="empty">Your garage is looking a little empty.</p></div><div class="cart-foot"><div><span>SUBTOTAL</span><b id="subtotal">₹0</b></div><button class="cta" id="checkout">CHECKOUT PREVIEW ↗</button><small>Demo only — no payment will be collected.</small></div></aside><script src="products.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Scale Society — curated die-cast models for collectors"
+    />
+    <title>Scale Society | Curated for the Collectors</title>
+    <link rel="icon" href="ss.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <div class="strip">Pan-India delivery from Jaipur</div>
+    <header>
+      <button id="menu" aria-label="Menu" aria-expanded="false">☰</button
+      ><a class="brand" href="#top"><img src="ss.png" alt="Scale Society" /></a>
+      <nav>
+        <a href="#top">Home</a
+        ><a href="#collection" data-category="All">Shop all</a
+        ><a href="#arrivals">New arrivals</a><a href="#brands">Brands</a
+        ><a href="#collections">Collections</a
+        ><a href="#collection" data-category="Premium">Premium</a
+        ><a href="#about">About us</a>
+      </nav>
+      <div class="actions">
+        <button id="search" aria-label="Search">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7.5" />
+            <path d="M16 16L22 22" />
+          </svg></button
+        ><button id="saved" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 21L3 12C-3 5 6 0 12 6C18 0 27 5 21 12Z" /></svg
+          ><span id="heartCount"></span></button
+        ><button id="cartToggle" aria-label="Your bag">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 7h16l1 15H3z M8 10V6a4 4 0 0 1 8 0v4" /></svg
+          ><em id="cartCount">0</em>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="cinema" hidden>
+        <div class="frame"><img src="skyline.avif" alt="" /><i></i></div>
+        <div class="signature">
+          <img src="ss.png" alt="Scale Society" /><span
+            >Curated for the Collectors</span
+          >
+        </div>
+        <button id="skip">Skip intro →</button>
+      </div>
+
+      <div class="showroom">
+        <img
+          fetchpriority="high"
+          src="skyline.avif"
+          alt="Blue Skyline GT-R R34"
+        />
+        <div class="pitch">
+          <small class="eyebrow">Jaipur · India</small>
+          <h1>Curated for the<br />Collectors</h1>
+          <p>
+            Discover exceptional die-cast models, iconic automobiles and premium
+            collectibles for your collection.
+          </p>
+          <div>
+            <a class="cta" data-category="All" href="#collection"
+              >Explore collection</a
+            ><a class="cta" href="#arrivals">Shop new arrivals</a>
+          </div>
+        </div>
+        <a class="scroll" href="#discover">↓　Scroll</a>
+      </div>
+      <div id="discover">
+        <div><small>Focus</small>Die-cast models</div>
+        <div><small>Origin</small>Jaipur, India</div>
+        <div><small>Selection</small>Collector picks</div>
+        <div><small>Delivery</small>Pan-India</div>
+      </div>
+      <section id="brands">
+        <small class="eyebrow">Shop by brand</small>
+        <div class="rail"></div>
+      </section>
+      <section id="arrivals">
+        <small class="eyebrow">Just landed</small>
+        <div class="row head">
+          <h2>New arrivals</h2>
+          <a href="#collection" data-category="All">All models →</a>
+        </div>
+        <div class="grid"></div>
+      </section>
+      <section id="collections">
+        <small class="eyebrow">Featured collections</small>
+        <h2>Curated by culture</h2>
+        <div class="cult"></div>
+      </section>
+      <section id="collection">
+        <small class="eyebrow">Handpicked for your shelf</small>
+        <h2>The collection</h2>
+        <div id="filters" class="filters">
+          <input
+            type="search"
+            id="query"
+            placeholder="Search models"
+            aria-label="Search models"
+          /><button class="active" data-category="All">ALL MODELS</button
+          ><button data-category="Hot Wheels">HOT WHEELS</button
+          ><button data-category="Premium">PREMIUM</button
+          ><button data-category="JDM">JDM</button>
+        </div>
+        <div class="grid" id="productGrid"></div>
+      </section>
+      <section id="about" class="society">
+        <small class="eyebrow">The society</small>
+        <h2>A shelf is a biography.</h2>
+        <p>
+          Scale Society is a space for collectors who appreciate the details,
+          the design, and the machines behind every model.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="#top"><img src="ss.png" alt="Scale Society" /></a>
+      <p>© <span id="year"></span> Scale Society. Made for collectors.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog id="preview"></dialog>
+    <div class="shade" id="shade"></div>
+    <aside inert class="drawer" id="drawer">
+      <div class="drawer-head">
+        <h2>YOUR BAG</h2>
+        <button id="cartClose" aria-label="Close bag">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items">
+        <p class="empty">Your garage is looking a little empty.</p>
+      </div>
+      <div class="cart-foot">
+        <div><span>SUBTOTAL</span><b id="subtotal">₹0</b></div>
+        <button class="cta" id="checkout">CHECKOUT PREVIEW ↗</button
+        ><small>Demo only — no payment will be collected.</small>
+      </div>
+    </aside>
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
